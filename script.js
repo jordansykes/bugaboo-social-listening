@@ -31,16 +31,16 @@ document.addEventListener('DOMContentLoaded', function () {
 function drawWoWChart() {
   const ctx = document.getElementById('wowChart');
   if (!ctx || charts.wow) return;
-  // Prior update (28 Sept 2026) vs this update (23 Nov 2026) — 8-week gap
+  // Prior update (23 Nov 2026) vs this update (30 Nov 2026) — 1-week gap
   var metrics = [
     { label: 'Bugaboo Trustpilot ★',     prev: 4.00,  curr: 4.00  },
-    { label: 'Bugaboo Reviews (×100)',   prev: 27.12, curr: 27.45 },
-    { label: 'Bugaboo Sentiment',        prev: 0.58,  curr: 0.55  },
-    { label: 'Joolz Trustpilot ★',      prev: 2.80,  curr: 2.70  },
-    { label: 'Joolz Reviews (×100)',     prev: 12.35, curr: 13.45 },
-    { label: 'Joolz Sentiment',          prev: 0.00,  curr: -0.05 },
-    { label: 'Artipoppe Trustpilot ★*', prev: 4.00,  curr: 4.20  },
-    { label: 'Artipoppe Sentiment',      prev: 0.07,  curr: 0.09  },
+    { label: 'Bugaboo Reviews (×100)',   prev: 27.45, curr: 27.45 },
+    { label: 'Bugaboo Sentiment',        prev: 0.55,  curr: 0.55  },
+    { label: 'Joolz Trustpilot ★',      prev: 2.70,  curr: 2.70  },
+    { label: 'Joolz Reviews (×100)',     prev: 13.45, curr: 13.45 },
+    { label: 'Joolz Sentiment',          prev: -0.05, curr: -0.05 },
+    { label: 'Artipoppe Trustpilot ★',  prev: 4.20,  curr: 4.20  },
+    { label: 'Artipoppe Sentiment',      prev: 0.09,  curr: 0.09  },
   ];
   const labels = metrics.map(m => m.label);
   const deltas = metrics.map(m => parseFloat((m.curr - m.prev).toFixed(3)));

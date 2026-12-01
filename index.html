@@ -14,18 +14,15 @@
     <div class="logo-badge">B</div>
     <div>
       <div class="header-title">Bugaboo Group · Social Listening</div>
-      <div class="header-sub">Bugaboo · Joolz · Artipoppe &nbsp;|&nbsp; Week ending 30 Nov 2026 <span style="opacity:.7;">(covers 24 – 30 Nov · quiet Black Friday week)</span></div>
+      <div class="header-sub" id="week-sub"></div>
     </div>
   </div>
-  <div class="header-right">
-    <span class="pill live">● Live data</span>
-    <span class="pill warn">⚠ 2 active recalls · Joolz global recall page ~22 weeks past its "end of June" promise (11th check) · 3 law firms soliciting Aer2 claimants · ITC: Xiamen NBB default now confirmed on USITC; Bugaboo/Artipoppe still respondents</span>
-    <span class="pill">3 brands · 5 platforms</span>
-  </div>
+  <div class="header-right" id="header-pills"></div>
 </div>
 
 <div class="tabs">
   <div class="tab active" data-page="overview">Overview</div>
+  <div class="tab" data-page="actions">CX Action Plan <span class="tab-badge" id="action-count"></span></div>
   <div class="tab" data-page="bugaboo">Bugaboo</div>
   <div class="tab" data-page="joolz">Joolz</div>
   <div class="tab" data-page="artipoppe">Artipoppe</div>
@@ -39,139 +36,31 @@
 
 <!-- OVERVIEW -->
 <div class="page active" id="page-overview">
-  <div class="kpi-row">
-    <div class="kpi">
-      <div class="label">Bugaboo Trustpilot</div>
-      <div class="value warn">4.0 <span style="font-size:16px;">★</span></div>
-      <div class="delta">2,745 reviews · <span style="color:#888;font-size:11px;">→ flat · no reviews newer than late Oct visible to our fetch this week</span></div>
-    </div>
-    <div class="kpi">
-      <div class="label">Joolz Trustpilot</div>
-      <div class="value neg">2.7 <span style="font-size:16px;">★</span></div>
-      <div class="delta">1,345 reviews · <span style="color:#888;font-size:11px;">→ flat vs 23 Nov · 41% 1-star · recall-adapter complaints still on page 1</span></div>
-    </div>
-    <div class="kpi">
-      <div class="label">Artipoppe Sentiment</div>
-      <div class="value warn">Mixed</div>
-      <div class="delta">+0.09 · <span style="color:#888;font-size:11px;">→ flat</span> · Trustpilot 4.2★ / 84 (no new reviews since Sept) · no new coverage this week · Slate critique (8 Nov) not picked up</div>
-    </div>
-    <div class="kpi">
-      <div class="label">Active Recalls / Legal</div>
-      <div class="value neg">2 recalls + 4 matters</div>
-      <div class="delta">Joolz Aer2 (global page unrevised, 11th check · 3 law firms soliciting, no suit) · Bugaboo Giraffe class action (no public movement) · ITC 337-TA-1514 (Xiamen NBB default confirmed; no new notice since 17 Nov) · Ergobaby v. Mabe (Idaho)</div>
-    </div>
-  </div>
-
-  <div class="alert-banner" style="background:#fffbeb;border-color:#fcd34d;color:#92400e;">
-    <span>🔧</span>
-    <div><span class="bold">Joolz Aer2 recall — 11th check, still frozen; the legal exposure from last week stands:</span> We re-fetched joolz.com/global on 30 Nov: it <em>still</em> says "The revised Joolz Aer2 Car Seat Adapter Set is expected to become available end of June" (~22 weeks past), with no revised date. Three US firms are soliciting claimants — Johnson &amp; Becker, <strong>Ammons (2 Nov)</strong> and <strong>Migliaccio &amp; Rathod (19 Nov, incl. "failure to provide an effective remedy")</strong>. No new firm and no filed suit found this week. The CPSC notice (#26-568) and Joolz US page remain refund-only with no replacement mentioned. On Trustpilot, recall-related complaints have appeared (wrong/recalled adapter shipped; unclear refund amounts). Recommend closing the comms gap before a filed suit cites it. <a href="#" class="goto-recalls" style="color:#92400e;font-weight:600;">→ Full recall details in Recalls tab</a></div>
-  </div>
-
-  <div class="alert-banner">
-    <span>⚖️</span>
-    <div><span class="bold">ITC Inv. No. 337-TA-1514 — no new notice this week; last week's open question resolved:</span> The <strong>Xiamen New Baby Products default is now confirmed</strong> against the USITC's own 19 Oct notice (Commission determination not to review ID finding one respondent in default; NBB elected default 14 Sept, Order No. 13 on 17 Sept). Recap of recent moves: (1) <strong>17 Nov:</strong> Commission declined to review Order No. 18, which granted Ergobaby's unopposed motion to withdraw <strong>claim 3 of the '275 patent</strong> — Ergobaby still asserts claims 1–2, 5–6, 12, 16–17 ('275) and 1, 6–11, 17–18, 22–25 ('470). (2) <strong>26 Oct:</strong> Xiamen Danke Health Technology added as a respondent. (3) Xiamen New Baby Products in default (confirmed). Artipoppe B.V. and all three Bugaboo entities remain active respondents; no settlement, consent order or termination. ~Dec 2027 target unchanged. <a href="#" class="goto-recalls" style="color:#9f1239;font-weight:600;">→ Full details in Recalls tab</a></div>
-  </div>
-
-  <div class="info-banner">
-    <span>⚠️</span>
-    <div><span class="bold">Bugaboo durability complaints have widened beyond Dragonfly:</span> October Trustpilot reviews describe a <strong>Butterfly 2 chassis that "snapped" within a year</strong>, a <strong>Donkey 5 chassis "collapsing" at 11 months</strong> with two children seated, a Kangaroo handlebar-lock failure and an unresolved Butterfly 2 wheel claim — with warranty/CS slowness the common thread. The headline score holds at 4.0★, but the review text is more negative than the score. Bugaboo replies to 91% of negative reviews, usually within 48h. <em>No new chassis reports surfaced this week; the theme remains open.</em></div>
-  </div>
-
+  <div class="kpi-row" id="kpi-overview"></div>
   <div class="card">
-    <div class="card-title">Brand Sentiment Overview — 24 → 30 Nov 2026</div>
-    <div class="brand-row">
-      <div class="brand-icon" style="background:#e63946;color:#fff;">B</div>
-      <div>
-        <div class="brand-name">Bugaboo</div>
-        <div class="brand-sub">Strollers · Premium · Amsterdam · Mubadala Capital</div>
-      </div>
-      <div class="brand-bar-col">
-        <div class="sentiment-bar-wrap">
-          <div class="sentiment-bar"><div class="sentiment-fill" style="width:55%;background:#16a34a;"></div></div>
-        </div>
-        <div class="text-sm mt8">Sentiment score: +0.55 (flat) · Trustpilot 4.0★ / 2,745 · Black Friday still live on bugaboo.com (Cyber Monday URL redirects to it; up to 20% off) · UK: MadeForMums flags Donkey 6 Double at £1,326 (−£234) at John Lewis (27 Nov) · Korea premium-stroller boom coverage names Bugaboo · Oct chassis complaints still the open risk · Mumsnet: Cub review (4–5/5 scores), Donkey size gripes</div>
-      </div>
-      <div class="brand-meta">
-        <span class="sentiment-pill s-pos">Positive</span>
-        <div class="text-sm" style="margin-top:4px;">2,745 reviews</div>
-      </div>
-    </div>
-    <div class="brand-row">
-      <div class="brand-icon" style="background:#6366f1;color:#fff;">J</div>
-      <div>
-        <div class="brand-name">Joolz</div>
-        <div class="brand-sub">Strollers · Mid-premium · Amsterdam · Bugaboo Group</div>
-      </div>
-      <div class="brand-bar-col">
-        <div class="sentiment-bar-wrap">
-          <div class="sentiment-bar"><div class="sentiment-fill" style="width:1%;background:#dc2626;"></div></div>
-        </div>
-        <div class="text-sm mt8">Sentiment score: −0.05 (flat) · Trustpilot 2.7★ / 1,345 · recall-adapter confusion (same product number, slow refund confirmations) still prominent on page 1 · Geo3 safety complaint still has no visible Joolz reply · no new press or launches this week · Mumsnet: no new threads, recall still absent</div>
-      </div>
-      <div class="brand-meta">
-        <span class="sentiment-pill s-neg">Negative</span>
-        <div class="text-sm" style="margin-top:4px;">1,345 reviews</div>
-      </div>
-    </div>
-    <div class="brand-row">
-      <div class="brand-icon" style="background:#f59e0b;color:#fff;">A</div>
-      <div>
-        <div class="brand-name">Artipoppe</div>
-        <div class="brand-sub">Baby Carriers · Luxury · Netherlands</div>
-      </div>
-      <div class="brand-bar-col">
-        <div class="sentiment-bar-wrap">
-          <div class="sentiment-bar"><div class="sentiment-fill" style="width:9%;background:#d97706;"></div></div>
-        </div>
-        <div class="text-sm mt8">Sentiment score: +0.09 (flat) · Trustpilot 4.2★ / 84 (newest review still Sept) · quietest brand this week, with no new press, TikTok flare-up or Mumsnet thread · Slate critique not picked up · 5 legacy controversies dormant · ITC still active</div>
-      </div>
-      <div class="brand-meta">
-        <span class="sentiment-pill s-mix">Mixed</span>
-        <div class="text-sm" style="margin-top:4px;">Legal risk active</div>
-      </div>
-    </div>
+    <div class="card-title">What changed this week</div>
+    <div id="changes-all" class="chg-grid"></div>
+    <div class="no-change-line text-sm"></div>
   </div>
-
   <div class="two-col">
-    <div class="card">
-      <div class="card-title">Shifts Since Last Update (23 Nov → 30 Nov 2026)</div>
-      <div class="chart-wrap tall">
-        <canvas id="wowChart"></canvas>
-      </div>
-    </div>
-    <div class="card">
-      <div class="card-title">Hot Topics This Week</div>
-      <div class="table-wrap"><table>
-        <thead><tr><th>Topic</th><th>Brand</th><th>Sentiment</th></tr></thead>
-        <tbody>
-          <tr><td>⚠ Global recall page still says "end of June" — ~22 weeks stale, 11th check</td><td class="bold" style="color:#6366f1;">Joolz</td><td class="red">Urgent</td></tr>
-          <tr><td>⚠ 3 law firms soliciting Aer2 claimants (J&amp;B, Ammons, Migliaccio &amp; Rathod) — no new firm, no suit filed this week</td><td class="bold" style="color:#6366f1;">Joolz</td><td class="red">Watch</td></tr>
-          <tr><td>Black Friday/Cyber Monday: bugaboo.com up to 20% off (Kangaroo 20%, Fox 5 Renew/Donkey 6 15%, Butterfly 2 Plus/Dragonfly Plus 10%); Cyber Monday URL redirects to BF page</td><td class="bold" style="color:#e63946;">Bugaboo</td><td class="green">Positive</td></tr>
-          <tr><td>NEW — MadeForMums (27 Nov): Donkey 6 Double £1,326 from £1,560 at John Lewis; "scored 4.8 out of 5 in our testing"</td><td class="bold" style="color:#e63946;">Bugaboo</td><td class="green">Positive</td></tr>
-          <tr><td>NEW — Korea premium-stroller boom: Bugaboo, Cybex, Stokke standalone stores at Hyundai Dept Store (JoongAng Daily); Japan Times feature 26 Nov</td><td class="bold" style="color:#e63946;">Bugaboo</td><td class="green">Positive</td></tr>
-          <tr><td>ITC: Xiamen New Baby Products default now confirmed on USITC (19 Oct notice); no new notice since 17 Nov</td><td class="bold" style="color:#f59e0b;">Artipoppe / Bugaboo</td><td class="amber">Watch</td></tr>
-          <tr><td>Chassis/warranty complaint cluster (Butterfly 2, Donkey 5, Kangaroo) — no new reports, still unresolved</td><td class="bold" style="color:#e63946;">Bugaboo</td><td class="amber">Watch</td></tr>
-          <tr><td>Recall-adapter confusion on Trustpilot ("same product number", slow refund confirmations)</td><td class="bold" style="color:#6366f1;">Joolz</td><td class="red">Negative</td></tr>
-        </tbody>
-      </table></div>
-    </div>
+    <div class="card"><div class="card-title">Sentiment trend</div><div class="chart-wrap tall"><canvas id="sentTrend"></canvas></div></div>
+    <div class="card"><div class="card-title">Trustpilot trend</div><div class="chart-wrap tall"><canvas id="tpTrend"></canvas></div></div>
   </div>
-
   <div class="card">
-    <div class="card-title">This Week's Recommended Actions</div>
-    <div class="insight-item">
-      <div class="insight-dot"></div>
-      <div><span class="bold">Bugaboo — post-Black Friday: watch for delivery/backorder complaints, keep the chassis QA review moving:</span> Fox 5 Renew and Donkey 6 SKUs showed backorder going into Black Friday. Delayed BF orders are a classic December 1★ driver, so set proactive shipping-delay comms now. The cross-model chassis/warranty review (Butterfly 2, Donkey 5, Kangaroo) is still the main durability action. Separately, the Korea boom coverage is a positive PR asset to brief APAC on.</div>
-    </div>
-    <div class="insight-item">
-      <div class="insight-dot blue"></div>
-      <div><span class="bold">Joolz — the global recall page is now 11 checks / ~22 weeks stale; three law firms are recruiting:</span> Migliaccio &amp; Rathod explicitly lists "failure to provide an effective remedy" as a potential claim — the stale "end of June" wording is exactly that kind of evidence. Update joolz.com/global to confirm S2 availability and align it with the US/UK pages. On Trustpilot, publish a short explainer of how to tell the S2 adapter from recalled NL311- units, since reviewers say the product numbers look the same. Then run a CS sprint on 1★ reviews (phone access, UK returns, recall refunds).</div>
-    </div>
-    <div class="insight-item">
-      <div class="insight-dot amber"></div>
-      <div><span class="bold">Artipoppe — still quiet; nudge review volume:</span> No new Trustpilot reviews since September, so the 4.2★ rests on an ageing base. A post-purchase review request to Black Friday/holiday buyers would refresh it. Slate hasn't spread. Keep ITC on a monthly watch; the next real milestone is a Markman/claim-construction order or an evidentiary hearing date.</div>
-    </div>
+    <div class="card-title">Focus areas · open CX actions by weeks unresolved</div>
+    <div class="chart-wrap" style="height:300px;"><canvas id="focusChart"></canvas></div>
+    <div class="text-sm mt8">Bars are coloured by brand (red = Bugaboo, purple = Joolz, amber = Artipoppe). See the full prioritised checklist in the <a href="#" class="goto-tab" data-page="actions">CX Action Plan →</a></div>
   </div>
+</div>
+
+<!-- ACTION PLAN -->
+<div class="page" id="page-actions">
+  <div class="section-header">CX Action Plan <span class="brand-badge">Prioritised checklist · ongoing issues live here, not in the weekly feed</span></div>
+  <div class="card">
+    <div class="action-top"><div id="action-filters" class="filters"></div><div id="action-progress" class="progress"></div></div>
+    <div id="action-list"></div>
+  </div>
+  <div class="text-sm">P1 = do now · P2 = this month · P3 = monitor. "Moves" is the CX metric the action should improve. Items are added and retired in each weekly run; ticks are stored in your browser.</div>
 </div>
 
 <!-- BUGABOO -->
@@ -179,6 +68,13 @@
   <div class="section-header">
     Bugaboo <span class="brand-badge" style="background:#fef2f2;color:#e63946;">Positive · 4.0★ holds · Black Friday/Cyber Monday live · Korea boom coverage</span>
   </div>
+  <div class="kpi-row" id="kpi-bug"></div>
+  <div class="two-col">
+    <div class="card"><div class="card-title">What changed this week</div><div id="changes-bug"></div><div class="no-change-line text-sm"></div></div>
+    <div class="card"><div class="card-title">Sentiment &amp; Trustpilot trend</div><div class="chart-wrap tall"><canvas id="trend-bug"></canvas></div></div>
+  </div>
+  <details class="more"><summary>Background, sources &amp; Mumsnet <span>(ongoing context: open items are tracked in the CX Action Plan)</span></summary>
+
   <div class="kpi-row">
     <div class="kpi">
       <div class="label">Trustpilot Score</div>
@@ -318,13 +214,24 @@
       <div><span class="bold">Recommended action:</span> (1) Send proactive shipping-delay comms to backordered Black Friday buyers (Fox 5 Renew, Donkey 6) before they turn into December 1★ reviews. (2) Keep the cross-model chassis/frame warranty review and parts SLA moving. (3) Share the Korea coverage with APAC/PR. (4) Keep ITC and Giraffe on monthly legal check-ins; neither moved.</div>
     </div>
   </div>
+
+  </details>
 </div>
+
+
 
 <!-- JOOLZ -->
 <div class="page" id="page-joolz">
   <div class="section-header">
     Joolz <span class="brand-badge" style="background:#fee2e2;color:#991b1b;">Negative · 2.7★ · Recall page ~22 weeks stale (11th check) · 3 law firms soliciting claimants</span>
   </div>
+  <div class="kpi-row" id="kpi-joo"></div>
+  <div class="two-col">
+    <div class="card"><div class="card-title">What changed this week</div><div id="changes-joo"></div><div class="no-change-line text-sm"></div></div>
+    <div class="card"><div class="card-title">Sentiment &amp; Trustpilot trend</div><div class="chart-wrap tall"><canvas id="trend-joo"></canvas></div></div>
+  </div>
+  <details class="more"><summary>Background, sources &amp; Mumsnet <span>(ongoing context: open items are tracked in the CX Action Plan)</span></summary>
+
   <div class="kpi-row">
     <div class="kpi">
       <div class="label">Trustpilot Score</div>
@@ -442,13 +349,24 @@
       <div><span class="bold">Recommended action:</span> (1) Update joolz.com/global to confirm S2 availability and match the US/UK pages; brief legal on the three law-firm solicitations. (2) Publish a "how to tell the S2 adapter from a recalled NL311- unit" note (photo of label and code) and link it in Trustpilot replies. (3) Reply to the Geo3 reviewer publicly and log the case with QA. (4) Run a CS sprint on Oct–Nov 1–2★ reviews before the post-Black Friday delivery wave.</div>
     </div>
   </div>
+
+  </details>
 </div>
+
+
 
 <!-- ARTIPOPPE -->
 <div class="page" id="page-artipoppe">
   <div class="section-header">
     Artipoppe <span class="brand-badge" style="background:#fef3c7;color:#92400e;">Mixed · +0.09 flat · Trustpilot 4.2★ · quiet week · ITC still active</span>
   </div>
+  <div class="kpi-row" id="kpi-art"></div>
+  <div class="two-col">
+    <div class="card"><div class="card-title">What changed this week</div><div id="changes-art"></div><div class="no-change-line text-sm"></div></div>
+    <div class="card"><div class="card-title">Sentiment &amp; Trustpilot trend</div><div class="chart-wrap tall"><canvas id="trend-art"></canvas></div></div>
+  </div>
+  <details class="more"><summary>Background, sources &amp; Mumsnet <span>(ongoing context: open items are tracked in the CX Action Plan)</span></summary>
+
   <div class="kpi-row">
     <div class="kpi">
       <div class="label">Trustpilot (verified)</div>
@@ -570,19 +488,15 @@
       <div><span class="bold">Recommended action for Bugaboo Group:</span> (1) Add a post-purchase Trustpilot invite for holiday buyers to refresh the 4.2★ base, and use the service-praise story in "worth it?" content. (2) Ask Artipoppe product to address fabric fading (care guidance, warranty clarity). (3) Monitor whether Slate's framing spreads. (4) Keep ITC on a monthly watch toward claim construction and hearing dates.</div>
     </div>
   </div>
+
+  </details>
 </div>
+
+
 
 <!-- COMPARE -->
 <div class="page" id="page-compare">
   <div class="section-header">Brand Comparison — Week ending 30 Nov 2026</div>
-  <div class="info-banner" style="margin-bottom:16px;">
-    <span>ℹ️</span>
-    <div><span class="bold">Note on Joolz:</span> Joolz is a Bugaboo Group sister brand (acquired July 2025). Scores reflect distinct consumer brand positions, not rival companies. Both operate independently under Mubadala Capital.</div>
-  </div>
-  <div class="alert-banner" style="margin-bottom:16px;">
-    <span>⚖️</span>
-    <div><span class="bold">This week's headline: a quiet Black Friday week. All scores held, and the Joolz recall page remains the group's top unresolved risk.</span> Bugaboo held at 4.0★, with positive UK deal and Korea coverage. Joolz held at 2.7★, and the global recall page is unrevised for an 11th check while three law firms recruit. Artipoppe's verified 4.2★ makes it the highest-rated group brand on Trustpilot, though on a far smaller base (84 reviews). In the ITC case there was no new notice; Bugaboo and Artipoppe entities remain respondents.</div>
-  </div>
   <div class="card" style="margin-bottom:16px;">
     <div class="card-title">Sentiment &amp; Trustpilot Score</div>
     <div class="chart-wrap" style="height:260px;">
@@ -613,6 +527,15 @@
       </tbody>
     </table></div>
   </div>
+  <details class="more"><summary>Context &amp; strategic notes <span></span></summary>
+  <div class="info-banner" style="margin-bottom:16px;">
+    <span>ℹ️</span>
+    <div><span class="bold">Note on Joolz:</span> Joolz is a Bugaboo Group sister brand (acquired July 2025). Scores reflect distinct consumer brand positions, not rival companies. Both operate independently under Mubadala Capital.</div>
+  </div>
+  <div class="alert-banner" style="margin-bottom:16px;">
+    <span>⚖️</span>
+    <div><span class="bold">This week's headline: a quiet Black Friday week. All scores held, and the Joolz recall page remains the group's top unresolved risk.</span> Bugaboo held at 4.0★, with positive UK deal and Korea coverage. Joolz held at 2.7★, and the global recall page is unrevised for an 11th check while three law firms recruit. Artipoppe's verified 4.2★ makes it the highest-rated group brand on Trustpilot, though on a far smaller base (84 reviews). In the ITC case there was no new notice; Bugaboo and Artipoppe entities remain respondents.</div>
+  </div>
   <div class="card" style="margin-top:16px;">
     <div class="card-title">Strategic Opportunities for Bugaboo Group</div>
     <div class="insight-item">
@@ -632,17 +555,17 @@
       <div><span class="bold">Cross-brand — Slate grouped Bugaboo and Artipoppe together:</span> The group's two most fashion-led brands were named in the same critique. Any future joint collab (like the Kangaroo capsule) should put product function in front, not just styling.</div>
     </div>
   </div>
+  </details>
 </div>
+
+
 
 <!-- COMPETITORS · STROLLERS -->
 <div class="page" id="page-comp-strollers">
   <div class="section-header">
     Competitors · Strollers <span class="brand-badge" style="background:#f0f9ff;color:#0369a1;">UPPAbaby · Cybex · Nuna · BabyZen/Stokke</span>
   </div>
-  <div class="info-banner">
-    <span>ℹ️</span>
-    <div><span class="bold">Context:</span> Bugaboo Group's primary premium stroller competitors. <strong>Bugaboo and Joolz shown as Bugaboo Group brands</strong> for reference. <strong>This week (24–30 Nov):</strong> no new competitor launches, recalls or litigation surfaced, and Black Friday pricing carried into Cyber Monday. Kona comparison content so far (Bambi Baby) benchmarks against UPPAbaby's own Cruz V3/Minu V3 and Nuna TRIV, not Bugaboo, so the "Kona vs Dragonfly" gap is still open. Korea press groups <strong>Bugaboo, Cybex and Stokke</strong> as the premium brands with standalone Seoul stores. <strong>Carried from last update:</strong> UPPAbaby's <strong>Kona ($649.99) is on sale</strong> through UPPAbaby, Target, Amazon, Nordstrom, Pottery Barn Kids and Babylist (Taylor-Made Baby Co., updated 22 Nov). Black Friday is the main competitive story: <strong>Cybex Gazelle S is 35% off at Nordstrom ($839.93)</strong>, which undercuts Bugaboo's 15% on Donkey 6 in the convertible single-to-double segment. Stokke is running 20%+ off high chairs (not strollers), and GoodBuy Gear offered an extra 20% on pre-owned Bugaboo and Cybex through 22 Nov. No new litigation found for UPPAbaby, Cybex or Stokke. Nuna's RAVA litigation (SDNY Moncada + N.D. Cal MDL) continues with no new ruling surfaced.</div>
-  </div>
+  <div class="week-note"><b>This week:</b> <span class="comp-note" data-key="strollers"></span></div>
   <div class="card" style="margin-bottom:16px;">
     <div class="card-title">Scorecard — Bugaboo Group vs Competitors · Week ending 30 Nov 2026</div>
     <div class="table-wrap"><table>
@@ -731,7 +654,11 @@
       </table></div>
     </div>
   </div>
-
+  <details class="more"><summary>Competitor detail &amp; background <span></span></summary>
+  <div class="info-banner">
+    <span>ℹ️</span>
+    <div><span class="bold">Context:</span> Bugaboo Group's primary premium stroller competitors. <strong>Bugaboo and Joolz shown as Bugaboo Group brands</strong> for reference. <strong>This week (24–30 Nov):</strong> no new competitor launches, recalls or litigation surfaced, and Black Friday pricing carried into Cyber Monday. Kona comparison content so far (Bambi Baby) benchmarks against UPPAbaby's own Cruz V3/Minu V3 and Nuna TRIV, not Bugaboo, so the "Kona vs Dragonfly" gap is still open. Korea press groups <strong>Bugaboo, Cybex and Stokke</strong> as the premium brands with standalone Seoul stores. <strong>Carried from last update:</strong> UPPAbaby's <strong>Kona ($649.99) is on sale</strong> through UPPAbaby, Target, Amazon, Nordstrom, Pottery Barn Kids and Babylist (Taylor-Made Baby Co., updated 22 Nov). Black Friday is the main competitive story: <strong>Cybex Gazelle S is 35% off at Nordstrom ($839.93)</strong>, which undercuts Bugaboo's 15% on Donkey 6 in the convertible single-to-double segment. Stokke is running 20%+ off high chairs (not strollers), and GoodBuy Gear offered an extra 20% on pre-owned Bugaboo and Cybex through 22 Nov. No new litigation found for UPPAbaby, Cybex or Stokke. Nuna's RAVA litigation (SDNY Moncada + N.D. Cal MDL) continues with no new ruling surfaced.</div>
+  </div>
   <div class="card">
     <div class="card-title" style="color:#0ea5e9;">UPPAbaby · Sentiment +0.68 · Positive · Kona on sale</div>
     <div class="insight-item">
@@ -771,17 +698,17 @@
       <div>Keep commissioning Butterfly 2 vs YOYO3 content, and use the Mumsnet preference quotes (with permission) in UK travel-season creative.</div>
     </div>
   </div>
+  </details>
 </div>
+
+
 
 <!-- COMPETITORS · CARRIERS -->
 <div class="page" id="page-comp-carriers">
   <div class="section-header">
     Competitors · Carriers <span class="brand-badge" style="background:#fdf4ff;color:#9333ea;">Wildbird · Mabe · Sakura Bloom · Ergobaby · Tula</span>
   </div>
-  <div class="info-banner">
-    <span>ℹ️</span>
-    <div><span class="bold">Context:</span> Artipoppe's direct competitors in the premium/luxury carrier space, all overlapping with Bugaboo's core customer. <strong>This week:</strong> quiet, with no new ITC notice, no new Idaho ruling and no competitor launches found. The Xiamen New Baby Products default is now confirmed on the USITC's 19 Oct notice. <strong>Carried from last update:</strong> the ITC case narrowed by one claim (17 Nov) and added Xiamen Danke as a respondent (26 Oct). Mabe, Artipoppe and the Bugaboo entities remain respondents. Ergobaby is running Black Friday at 25% off bestsellers and 40% off last-chance styles (19 Nov–4 Dec). Tula's September relaunch drew no further coverage. Category safety noise: CPSC issued stop-use warnings on low-cost carriers (Babypark 3-in-1 in July; Bambora sling on 12 Nov), with no premium brand involved.</div>
-  </div>
+  <div class="week-note"><b>This week:</b> <span class="comp-note" data-key="carriers"></span></div>
   <div class="card" style="margin-bottom:16px;">
     <div class="card-title">Carrier Competitor Scorecard — Week ending 30 Nov 2026</div>
     <div class="table-wrap"><table>
@@ -834,10 +761,6 @@
       </tbody>
     </table></div>
   </div>
-  <div class="alert-banner">
-    <span>⚖️</span>
-    <div><span class="bold">ITC — the case is narrowing at the edges, not the core:</span> Ergobaby still asserts claims 1–2, 5–6, 12 and 16–17 of '275 and claims 1, 6–11, 17–18 and 22–25 of '470. The now-confirmed default by Xiamen New Baby Products means a likely exclusion order against that respondent's products, which helps Ergobaby's leverage. The Ergobaby v. Mabe Idaho docket (4:26-cv-00022) could not be accessed. Law360's report of Mabe's $16M bond request under Idaho's bad-faith patent law remains the latest public detail. Wildbird and Tula remain untouched by any of this litigation.</div>
-  </div>
   <div class="two-col">
     <div class="card">
       <div class="card-title">Sentiment — Carrier Competitors vs Artipoppe</div>
@@ -858,6 +781,15 @@
       </div>
     </div>
   </div>
+  <details class="more"><summary>Competitor detail &amp; litigation background <span></span></summary>
+  <div class="info-banner">
+    <span>ℹ️</span>
+    <div><span class="bold">Context:</span> Artipoppe's direct competitors in the premium/luxury carrier space, all overlapping with Bugaboo's core customer. <strong>This week:</strong> quiet, with no new ITC notice, no new Idaho ruling and no competitor launches found. The Xiamen New Baby Products default is now confirmed on the USITC's 19 Oct notice. <strong>Carried from last update:</strong> the ITC case narrowed by one claim (17 Nov) and added Xiamen Danke as a respondent (26 Oct). Mabe, Artipoppe and the Bugaboo entities remain respondents. Ergobaby is running Black Friday at 25% off bestsellers and 40% off last-chance styles (19 Nov–4 Dec). Tula's September relaunch drew no further coverage. Category safety noise: CPSC issued stop-use warnings on low-cost carriers (Babypark 3-in-1 in July; Bambora sling on 12 Nov), with no premium brand involved.</div>
+  </div>
+  <div class="alert-banner">
+    <span>⚖️</span>
+    <div><span class="bold">ITC — the case is narrowing at the edges, not the core:</span> Ergobaby still asserts claims 1–2, 5–6, 12 and 16–17 of '275 and claims 1, 6–11, 17–18 and 22–25 of '470. The now-confirmed default by Xiamen New Baby Products means a likely exclusion order against that respondent's products, which helps Ergobaby's leverage. The Ergobaby v. Mabe Idaho docket (4:26-cv-00022) could not be accessed. Law360's report of Mabe's $16M bond request under Idaho's bad-faith patent law remains the latest public detail. Wildbird and Tula remain untouched by any of this litigation.</div>
+  </div>
   <div class="card">
     <div class="card-title">Ergobaby · Tula · Sakura Bloom · Chekoh</div>
     <div class="insight-item">
@@ -877,13 +809,23 @@
       <div><span class="bold">Strategic insight for Bugaboo Group:</span> Artipoppe is squeezed on function (Ergobaby), aesthetics at lower prices (Wildbird, Tula) and legally (ITC). Its best differentiator this period is service quality, now evidenced by a verified 4.2★. Bugaboo's scaled 4.0★ on 2,745 reviews remains the group's credibility anchor in "is premium baby gear worth it?" content.</div>
     </div>
   </div>
+  </details>
 </div>
+
+
 
 <!-- RECALLS -->
 <div class="page" id="page-recalls">
   <div class="section-header">
     Active Recalls &amp; Legal Matters <span class="brand-badge" style="background:#fef3c7;color:#92400e;">2 recalls · 4 legal matters · Joolz: 11th check, page unrevised · ITC: NBB default confirmed</span>
   </div>
+  <div class="card">
+    <div class="card-title">Recall &amp; legal tracker · green row = moved this week</div>
+    <div class="table-wrap" id="legal-tracker"></div>
+    <div class="text-sm mt8">Tracked separately from sentiment scores.</div>
+  </div>
+  <details class="more"><summary>Full case files, timelines &amp; sources <span></span></summary>
+
   <p style="font-size:13px;color:#666;margin-bottom:20px;line-height:1.6;">
     Active product safety recalls and legal actions across the Bugaboo Group portfolio. <strong>Tracked separately from sentiment scores</strong> to avoid skewing overall brand ratings. <em>This update covers 24 – 30 Nov 2026.</em>
   </p>
@@ -1158,7 +1100,11 @@
       <div><span class="bold">Separation from sentiment scores:</span> None of the recalls or legal matters above are factored into brand sentiment scores. Sentiment reflects organic social and review conversation; recalls and litigation are monitored as a distinct risk category.</div>
     </div>
   </div>
+
+  </details>
 </div>
+
+
 
 </div><!-- /main -->
 
@@ -1167,6 +1113,7 @@
 </div>
 
 
+<script src="./data.js"></script>
 <script src="./script.js"></script>
 </body>
 </html>

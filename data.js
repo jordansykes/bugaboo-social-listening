@@ -8,9 +8,9 @@
 // ════════════════════════════════════════════════════════════════
 
 const DASH = {
-  weekEnding: '2026-11-30',
-  weekLabel: '30 Nov 2026',
-  covers: '24 – 30 Nov',
+  weekEnding: '2026-12-07',
+  weekLabel: '7 Dec 2026',
+  covers: '1 – 7 Dec',
 };
 
 // Weekly snapshots. sent = sentiment (−1…+1), tp = Trustpilot ★, rev = Trustpilot review count.
@@ -28,29 +28,33 @@ const HISTORY = [
   { week: '28 Sep', bug: { sent: 0.58, tp: 4.0, rev: 2712 }, joo: { sent: 0.00, tp: 2.8, rev: 1235 }, art: { sent: 0.07, tp: null, rev: null } },
   { week: '23 Nov', bug: { sent: 0.55, tp: 4.0, rev: 2745 }, joo: { sent: -0.05, tp: 2.7, rev: 1345 }, art: { sent: 0.09, tp: 4.2, rev: 84 } },
   { week: '30 Nov', bug: { sent: 0.55, tp: 4.0, rev: 2745 }, joo: { sent: -0.05, tp: 2.7, rev: 1345 }, art: { sent: 0.09, tp: 4.2, rev: 84 } },
+  { week: '7 Dec',  bug: { sent: 0.54, tp: 4.0, rev: 2745 }, joo: { sent: -0.04, tp: 2.7, rev: 1345 }, art: { sent: 0.09, tp: 4.2, rev: 84 } },
 ];
 
 // ONLY things that are new or moved this week. impact: pos | neg | neutral
 const CHANGES = [
-  { brand: 'Bugaboo', impact: 'pos', title: 'Korea premium-stroller boom names Bugaboo',
-    detail: 'JoongAng Daily: Bugaboo, Cybex and Stokke opened standalone stores at Hyundai Dept Store. Japan Times follow-up feature on 26 Nov.',
-    url: 'https://www.koreajoongangdaily.com/business/baby-rebound-sends-department-stores-chasing-family-wallets/12914006' },
-  { brand: 'Bugaboo', impact: 'pos', title: 'MadeForMums pushes a Donkey 6 UK Black Friday deal (27 Nov)',
-    detail: 'Donkey 6 Double £1,326 (−£234) at John Lewis. "Scored 4.8 out of 5 in our original testing."',
-    url: 'https://madeformums.com/news/product-news/bugaboo-donkey-6-black-friday-deal' },
-  { brand: 'Bugaboo', impact: 'pos', title: 'Mumsnet editorial review of the Bugaboo Cub',
-    detail: 'RRP £749 · 5/5 for ease of use and fold · basket access and canopy flagged as weak spots.',
-    url: 'https://www.mumsnet.com/reviews/bugaboo-cub-2-in-1-pushchair-review' },
-  { brand: 'Joolz', impact: 'neg', title: 'Recall-adapter confusion showing up in reviews',
-    detail: 'Trustpilot reviewers say the replacement adapter "has the same product number" as the recalled one, and refund confirmation is slow.',
-    url: 'https://www.trustpilot.com/review/www.joolz.com' },
-  { brand: 'Artipoppe', impact: 'neutral', title: 'ITC: Xiamen New Baby default confirmed on USITC',
-    detail: 'Confirmed on the 19 Oct notice. No change to Bugaboo/Artipoppe status; one less respondent contesting.',
-    url: 'https://www.usitc.gov/fed_reg_notices/section_337_notices/certain_adjustable_child_carriers_and_components_101926.htm' },
+  { brand: 'Bugaboo', impact: 'neg', title: 'Fathercraft travel-stroller guide puts Butterfly 2 in its "avoid" tier',
+    detail: 'Fathercraft\'s "Best Travel Stroller 2026" (10 tested; page re-modified 6 Dec): "The fold doesn\'t work… doesn\'t lock eight out of ten times. Great ride. Terrible travel stroller." It ranks high for travel-stroller searches.',
+    url: 'https://fathercraft.com/best-travel-strollers/' },
+  { brand: 'Joolz', impact: 'pos', title: 'Same guide names the Joolz Aer2 best overall and best for flying',
+    detail: '"Our favorite fold in a travel stroller: quick, one-handed." UPPAbaby Minu V3 is best for long walks. The guide doesn\'t mention the adapter recall.',
+    url: 'https://fathercraft.com/best-travel-strollers/' },
+  { brand: 'Bugaboo', impact: 'neutral', title: 'NYC "strollers as status symbol" feature shows three Bugaboos, but quotes UPPAbaby',
+    detail: 'Syndicated 6 Dec (original 30 Nov). It shows Kangaroo ($1,100), Donkey 6 ($1,600) and Dragonfly ($1,349) next to UPPAbaby Vista V2, Nuna, Silver Cross, Doona, Fendi, Dior and Gucci. UPPAbaby\'s VP of product marketing is quoted; Bugaboo isn\'t.',
+    url: 'https://laviezine.com/1694682/baby-strollers-have-become-nycs-latest-status-symbol' },
+  { brand: 'Bugaboo', impact: 'neutral', title: 'After Black Friday, the US site moves to a gifting and winter-accessory push',
+    detail: 'Holiday gift guide (3 Dec): Stardust $349, Thermolite footmuff $249.95, Giraffe high chair $264.10, changing backpack. Email "For every winter adventure" (4 Dec) leads with the 4-year warranty and 100-day trial. Note: the gift guide features the Giraffe while the SDNY class action is pending.',
+    url: 'https://www.bugaboo.com/us-en/blog/holiday-gift-ideas-for-new-parents.html' },
+  { brand: 'Joolz', impact: 'pos', title: 'Mumsnet "Buggy for third baby": Joolz Aer recommended twice (first picked up this week)',
+    detail: '"It has a proper bassinet that folds while attached extremely compact. Loved it". "Bassinet is approved for overnight sleeping." The thread dates from Oct; it surfaced this week.',
+    url: 'https://www.mumsnet.com/talk/parenting/5589200-buggy-for-third-baby' },
+  { brand: 'Group', impact: 'neutral', title: 'Not tracked before: Mabē is suing Ergobaby for false advertising in N.D. Cal.',
+    detail: 'Mabē, LLC v. Ergo Baby Carrier, Inc., No. 4:26-cv-04642 (Finnegan for Mabē). This opens a second front alongside Ergobaby v. Mabē (Idaho) and ITC 337-TA-1514, where Artipoppe and Bugaboo are co-respondents. Filing date and status aren\'t public; ask counsel.',
+    url: 'https://www.finnegan.com/en/work/experience/mabe-llc-v-the-ergo-baby-carrier-inc-326-cv-04642-nd-cal.html' },
 ];
 
 // Checked this week, nothing moved (shown as one muted line, not as alerts).
-const NO_CHANGE = 'Trustpilot scores · sentiment scores · Joolz global recall page (11th check) · CPSC #26-568 · Aer2 law-firm solicitations · Giraffe class action · competitor pricing';
+const NO_CHANGE = 'Trustpilot scores (public pages show nothing newer than late Oct; scores held) · Joolz global recall page (12th check, still "end of June") · Joolz US page / CPSC #26-568 · Giraffe class action (no MTD ruling) · ITC 337-TA-1514 (latest notice still 17 Nov) · Ergobaby v. Mabē (Idaho) · Artipoppe Trustpilot, Mumsnet & TikTok · CPSC carrier warnings (none since Bambora, 12 Nov) · stroller recalls (none Nov–Dec)';
 
 // Prioritised CX checklist. Ongoing/unchanged issues live here, not in CHANGES.
 // priority: P1 (do now) | P2 (this month) | P3 (monitor). lever = the CX metric it moves.
@@ -70,7 +74,10 @@ const ACTIONS = [
     why: 'Safety-framed 1★ (28 Oct) still has no visible reply.', lever: 'Safety perception' },
   { id: 'bug-bf-delays', priority: 'P1', brand: 'Bugaboo', since: '2026-11-30', status: 'open',
     task: 'Send proactive shipping-delay comms to backordered Black Friday buyers (Fox 5 Renew, Donkey 6)',
-    why: 'Delayed holiday orders are a classic December 1★ driver.', lever: 'Trustpilot ★' },
+    why: 'Delayed holiday orders are a classic December 1★ driver. The sale has ended; backorders now land in the gifting window.', lever: 'Trustpilot ★' },
+  { id: 'bug-butterfly-fold', priority: 'P2', brand: 'Bugaboo', since: '2026-12-07', status: 'open',
+    task: 'Respond to Fathercraft\'s "avoid" verdict on the Butterfly 2 fold: offer a re-test, publish a fold-lock how-to and check CS data for a fold-lock fault pattern',
+    why: 'A high-ranking travel guide says the fold "doesn\'t lock eight out of ten times" and names the Joolz Aer2 the winner.', lever: 'Consideration · travel share'},
   { id: 'bug-chassis', priority: 'P1', brand: 'Bugaboo', since: '2026-11-23', status: 'open',
     task: 'Run a cross-model chassis/frame warranty review and set a replacement-parts SLA',
     why: 'Frame failures reported on Butterfly 2, Donkey 5 and Kangaroo; replacements stall.', lever: 'Sentiment · Trustpilot ★' },
@@ -89,25 +96,32 @@ const ACTIONS = [
   { id: 'bug-kona', priority: 'P3', brand: 'Bugaboo', since: '2026-11-23', status: 'open',
     task: 'Brief editorial partners on Dragonfly Plus vs UPPAbaby Kona (overhead-bin fit vs gate-check)',
     why: 'No Kona vs Dragonfly content yet; get ahead of it.', lever: 'Consideration' },
+  { id: 'bug-pr-sov', priority: 'P3', brand: 'Bugaboo', since: '2026-12-07', status: 'open',
+    task: 'Offer a Bugaboo spokesperson to lifestyle press for "stroller as status symbol" stories',
+    why: 'The 30 Nov NYC piece showed three Bugaboos but quoted only UPPAbaby.', lever: 'Share of voice'},
+  { id: 'bug-giraffe-promo', priority: 'P3', brand: 'Bugaboo', since: '2026-12-07', status: 'open',
+    task: 'Check with legal that featuring the Giraffe in holiday promos is fine while the SDNY motion is pending, and link the recall-repair info from the product page',
+    why: 'The 3 Dec gift guide features the Giraffe at $264.10.', lever: 'Risk visibility'},
   { id: 'grp-legal', priority: 'P3', brand: 'Group', since: '2026-09-28', status: 'open',
-    task: 'Legal: manual PACER pull on Giraffe (MTD pending since Feb) and get the ITC schedule from counsel',
-    why: 'Docket sites block automated checks.', lever: 'Risk visibility' },
+    task: 'Legal: manual PACER pull on Giraffe (MTD pending since Feb) and Mabē v. Ergobaby (N.D. Cal.); get the ITC schedule from counsel',
+    why: 'Docket sites block automated checks. The Mabē false-advertising suit surfaced 7 Dec.', lever: 'Risk visibility' },
 ];
 
 // Legal / recall tracker. changedThisWeek drives the highlight.
 const LEGAL = [
-  { matter: 'Joolz Aer2 adapter recall', brand: 'Joolz', status: 'Refund live · global page stale', lastChange: '19 Nov 2026', changedThisWeek: false, note: '11th check: page, US page and CPSC unchanged' },
-  { matter: 'ITC 337-TA-1514 (Ergobaby)', brand: 'Bugaboo · Artipoppe', status: 'Pre-determination · target ~Dec 2027', lastChange: '17 Nov 2026', changedThisWeek: true, note: 'Xiamen NBB default confirmed on USITC (19 Oct notice)' },
-  { matter: 'Giraffe highchair class action (SDNY)', brand: 'Bugaboo', status: 'Motion to dismiss pending', lastChange: 'Feb 2026', changedThisWeek: false, note: 'No ruling or settlement found' },
-  { matter: 'Ergobaby v. Mabe (Idaho)', brand: 'Competitor', status: '$16M bond motion pending', lastChange: 'Early 2026', changedThisWeek: false, note: 'No public ruling' },
+  { matter: 'Joolz Aer2 adapter recall', brand: 'Joolz', status: 'Refund live · global page stale', lastChange: '19 Nov 2026', changedThisWeek: false, note: '12th check (7 Dec): global page still "end of June"; US page and CPSC unchanged' },
+  { matter: 'ITC 337-TA-1514 (Ergobaby)', brand: 'Bugaboo · Artipoppe', status: 'Pre-determination · target ~Dec 2027', lastChange: '17 Nov 2026', changedThisWeek: false, note: 'No new USITC notice since 17 Nov' },
+  { matter: 'Giraffe highchair class action (SDNY)', brand: 'Bugaboo', status: 'Motion to dismiss pending', lastChange: 'Feb 2026', changedThisWeek: false, note: 'No ruling or settlement found. Giraffe featured in the 3 Dec holiday gift guide' },
+  { matter: 'Ergobaby v. Mabē (Idaho)', brand: 'Competitor', status: '$16M bond motion pending', lastChange: 'Early 2026', changedThisWeek: false, note: 'No public ruling' },
+  { matter: 'Mabē v. Ergobaby (N.D. Cal. 4:26-cv-04642)', brand: 'Competitor', status: 'False-advertising suit · status not public', lastChange: 'First tracked 7 Dec 2026', changedThisWeek: true, note: 'New to tracker: Mabē (Finnegan) sues Ergobaby for false advertising' },
 ];
 
 // Competitor sentiment (for the competitor charts).
-const COMP_STROLLERS = { labels: ['Bugaboo', 'UPPAbaby', 'BabyZen/Stokke', 'Maxi-Cosi', 'Cybex', 'Nuna', 'Joolz'], data: [0.55, 0.68, 0.60, 0.57, 0.47, 0.35, -0.05] };
+const COMP_STROLLERS = { labels: ['Bugaboo', 'UPPAbaby', 'BabyZen/Stokke', 'Maxi-Cosi', 'Cybex', 'Nuna', 'Joolz'], data: [0.54, 0.68, 0.60, 0.57, 0.47, 0.35, -0.04] };
 const COMP_CARRIERS  = { labels: ['Tula', 'Wildbird', 'Ergobaby', 'Sakura Bloom', 'Mabe', 'Artipoppe'], data: [0.78, 0.75, 0.75, 0.65, 0.42, 0.09] };
 
 // One-line competitor notes for this week (leave '' if nothing moved).
 const COMP_CHANGES = {
-  strollers: 'No competitor launches, recalls or litigation this week. Black Friday pricing carried into Cyber Monday. Korea press groups Bugaboo with Cybex and Stokke as the premium brands with Seoul standalone stores.',
-  carriers: 'Quiet week: no new ITC notice, Idaho ruling or competitor launch. The Xiamen New Baby default (an ITC co-respondent) is now confirmed on USITC.',
+  strollers: 'Fathercraft travel guide (re-modified 6 Dec): Joolz Aer2 is best overall, UPPAbaby Minu V3 best for long walks, Bugaboo Butterfly 2 "avoid". A NYC status-stroller feature (30 Nov) gave UPPAbaby (Vista V2) the only brand quote, beside Nuna, Silver Cross, Doona and fashion houses. No competitor recalls: Babylist\'s tracker shows no stroller recalls in Nov–Dec.',
+  carriers: 'Mabē v. Ergobaby (N.D. Cal.), a false-advertising suit, surfaced as Mabē\'s counter-front to Ergobaby\'s Idaho suit and the ITC case. No new ITC notice since 17 Nov. No new CPSC carrier warnings since Bambora (12 Nov).',
 };
